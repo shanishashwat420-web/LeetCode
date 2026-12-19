@@ -45,6 +45,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/shanishashwat420-web/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shanishashwat420-web/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/shanishashwat420-web/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/shanishashwat420-web/LeetCode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2784-check-if-array-is-good](https://github.com/shanishashwat420-web/LeetCode/tree/master/2784-check-if-array-is-good) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shanishashwat420-web/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/shanishashwat420-web/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -107,6 +108,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shanishashwat420-web/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/shanishashwat420-web/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shanishashwat420-web/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/shanishashwat420-web/LeetCode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/shanishashwat420-web/LeetCode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shanishashwat420-web/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shanishashwat420-web/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
