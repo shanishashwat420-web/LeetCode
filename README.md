@@ -202,6 +202,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shanishashwat420-web/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shanishashwat420-web/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0203-remove-linked-list-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0203-remove-linked-list-elements) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -260,4 +261,8 @@
 | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/shanishashwat420-web/LeetCode/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/shanishashwat420-web/LeetCode/tree/master/2185-counting-words-with-a-given-prefix) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
