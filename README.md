@@ -129,6 +129,7 @@
 | [0415-add-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0504-base-7](https://github.com/shanishashwat420-web/LeetCode/tree/master/0504-base-7) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shanishashwat420-web/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2427-number-of-common-factors](https://github.com/shanishashwat420-web/LeetCode/tree/master/2427-number-of-common-factors) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shanishashwat420-web/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shanishashwat420-web/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -203,6 +204,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shanishashwat420-web/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shanishashwat420-web/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0203-remove-linked-list-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0203-remove-linked-list-elements) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shanishashwat420-web/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Prefix Sum
 |  |
 | ------- |
