@@ -131,6 +131,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0043-multiply-strings) |
+| [0319-bulb-switcher](https://github.com/shanishashwat420-web/LeetCode/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0504-base-7](https://github.com/shanishashwat420-web/LeetCode/tree/master/0504-base-7) |
@@ -288,4 +289,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shanishashwat420-web/LeetCode/tree/master/0141-linked-list-cycle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shanishashwat420-web/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
