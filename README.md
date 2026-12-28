@@ -68,6 +68,7 @@
 | [0415-add-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/shanishashwat420-web/LeetCode/tree/master/0867-transpose-matrix) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/shanishashwat420-web/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/shanishashwat420-web/LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shanishashwat420-web/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/shanishashwat420-web/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/shanishashwat420-web/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -144,6 +145,7 @@
 | [0504-base-7](https://github.com/shanishashwat420-web/LeetCode/tree/master/0504-base-7) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shanishashwat420-web/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2427-number-of-common-factors](https://github.com/shanishashwat420-web/LeetCode/tree/master/2427-number-of-common-factors) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/shanishashwat420-web/LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/shanishashwat420-web/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shanishashwat420-web/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shanishashwat420-web/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -315,6 +317,7 @@
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/shanishashwat420-web/LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Zero-Sum Game
 |  |
 | ------- |
