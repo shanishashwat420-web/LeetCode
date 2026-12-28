@@ -31,6 +31,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/shanishashwat420-web/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0456-132-pattern](https://github.com/shanishashwat420-web/LeetCode/tree/master/0456-132-pattern) |
+| [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/shanishashwat420-web/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/shanishashwat420-web/LeetCode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/shanishashwat420-web/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -139,6 +140,7 @@
 | [0319-bulb-switcher](https://github.com/shanishashwat420-web/LeetCode/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
 | [0504-base-7](https://github.com/shanishashwat420-web/LeetCode/tree/master/0504-base-7) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shanishashwat420-web/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2427-number-of-common-factors](https://github.com/shanishashwat420-web/LeetCode/tree/master/2427-number-of-common-factors) |
@@ -288,6 +290,7 @@
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/shanishashwat420-web/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
 ## Backtracking
 |  |
 | ------- |
@@ -300,4 +303,20 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/shanishashwat420-web/LeetCode/tree/master/0319-bulb-switcher) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
