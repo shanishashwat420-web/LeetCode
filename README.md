@@ -145,6 +145,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/shanishashwat420-web/LeetCode/tree/master/0486-predict-the-winner) |
 | [0504-base-7](https://github.com/shanishashwat420-web/LeetCode/tree/master/0504-base-7) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shanishashwat420-web/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shanishashwat420-web/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2427-number-of-common-factors](https://github.com/shanishashwat420-web/LeetCode/tree/master/2427-number-of-common-factors) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/shanishashwat420-web/LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
