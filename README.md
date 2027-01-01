@@ -67,6 +67,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0043-multiply-strings) |
+| [0258-add-digits](https://github.com/shanishashwat420-web/LeetCode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0415-add-strings) |
 | [0867-transpose-matrix](https://github.com/shanishashwat420-web/LeetCode/tree/master/0867-transpose-matrix) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/shanishashwat420-web/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -140,6 +141,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0043-multiply-strings) |
+| [0258-add-digits](https://github.com/shanishashwat420-web/LeetCode/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/shanishashwat420-web/LeetCode/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/shanishashwat420-web/LeetCode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shanishashwat420-web/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -209,6 +211,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/shanishashwat420-web/LeetCode/tree/master/0258-add-digits) |
 | [2427-number-of-common-factors](https://github.com/shanishashwat420-web/LeetCode/tree/master/2427-number-of-common-factors) |
 ## Euclidean Algorithm
 |  |
